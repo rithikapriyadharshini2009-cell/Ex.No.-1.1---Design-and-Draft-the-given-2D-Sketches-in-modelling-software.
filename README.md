@@ -1,5 +1,6 @@
 # Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
-
+##Date : 28 / 11/2026
+## Name: Rithika priyadharshini
 ## AIM
 
 To sketch the given drawing with dimensions using fusion 360 tool.
@@ -42,6 +43,9 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+
+<img width="1600" height="794" alt="SOLID 1111" src="https://github.com/user-attachments/assets/559c9ab4-ba7f-4b67-91e8-42cb1c2749e5" />
+<img width="1152" height="812" alt="1 1" src="https://github.com/user-attachments/assets/b141042d-125c-4d2d-ae1f-6f73af06ae15" />
 
 
 ## RESULT
