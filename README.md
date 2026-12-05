@@ -13,10 +13,11 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
-
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1.Launch Autodesk Fusion 360 and create a new design file.
+2.Click on the Create Sketch option to begin the sketching process
+3.Choose a suitable reference plane (XY, YZ, or XZ) for drawing.
+4.Use the available sketch tools, such as Line, Circle, Arc, Rectangle and Polygon, to construct the required 2D drawing.
+5.Complete the sketch according to the given design.
 
 ![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
 
